@@ -1,0 +1,6 @@
+apiVersion: joindevops.com/v1
+kind: Student
+metadata:
+  name: ravi
+spec:
+  batch: 92s
